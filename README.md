@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an anspiring software developer with a passion for building practical applications and exploring how technology can solve everyday problems. I enjoy learning independently, experimenting with different proramming languages and turning my ideas into working projects. Currently focused on Python and Swift, I'm particularly interested in software engineering, application development and robotics. Always curious to learn something new and take on projects that challenge me 
+I'm an aspiring software developer with a passion for building practical applications and exploring how technology can solve everyday problems. I enjoy learning independently, experimenting with different programming languages and turning my ideas into working projects. Currently focused on Python and Swift, I'm particularly interested in software engineering, application development and robotics. Always curious to learn something new and take on projects that challenge me.
 
 
 ## 🌐 Socials:
